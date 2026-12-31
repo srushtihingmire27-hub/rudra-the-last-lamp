@@ -1,0 +1,12 @@
+# Godot 4 editor cache and imported assets
+.godot/
+android/
+*.translation
+
+# Local saves / exports
+build/
+export/
+*.log
+
+# OS metadata
+.DS_Store
